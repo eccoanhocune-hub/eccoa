@@ -1,15 +1,14 @@
 {
  "app": "eccoa",
- "versao": "1.4.0",
- "arquivo": "eccoa-atualizacao-1.4.0.zip",
- "sha256": "c0e62e45502923a33cb43f20145e7e7826323a3ae08f0ed0969210753fe76110",
- "tamanho": 1975232,
+ "versao": "1.4.1",
+ "arquivo": "eccoa-atualizacao-1.4.1.zip",
+ "sha256": "2329785714bebc51211a8c2130f37e1b79b5fddbe28ee2b4ea878542dad83d69",
+ "tamanho": 5497735,
  "novidades": [
-  "Escala sem código pelo celular (botão \"Ver a escala\"); só o administrador muda a escala, os lembretes e os contatos",
-  "Tela preta agora fica em Ajustes, no modo administrador",
-  "Identificar telas: cada monitor mostra o seu número (Tela 1, Tela 2…)",
-  "Bíblias: acrescente outras versões por arquivo (JSON ou XML)",
-  "Textos de ajuda revisados e restos do protótipo removidos"
+  "Comunicação só entra no culto de sábado",
+  "Fundos da Bíblia: 10 fotos (Deus, paisagens e animais), livres de direitos; e dá para acrescentar as suas",
+  "Instalar em outro computador pelo Google Drive da conta do Eccoa, sem pen drive",
+  "Modo administrador no fim dos Ajustes, com a caixa da senha menor"
  ],
- "publicado": "2026-12-04 02:06"
+ "publicado": "2026-12-04 03:52"
 }
