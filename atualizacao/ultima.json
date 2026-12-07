@@ -1,11 +1,12 @@
 {
  "app": "eccoa",
- "versao": "1.4.2",
- "arquivo": "eccoa-atualizacao-1.4.2.zip",
- "sha256": "432095585649a256ad1fd578f9e2ebaeb579368f6c4efa43d71e6601812ad904",
- "tamanho": 5500201,
+ "versao": "1.4.3",
+ "arquivo": "eccoa-atualizacao-1.4.3.zip",
+ "sha256": "9d00228f49f3d7a81d7f772289803397905adf43b26af9699ff3b925fe6e3895",
+ "tamanho": 5500870,
  "novidades": [
-  "O Eccoa pergunta se este computador é o PC da igreja e mostra o nome no topo (muda em Ajustes → Este computador)"
+  "Botões com acabamento mais caprichado e foco visível pelo teclado",
+  "Correção: a prévia da tela de descanso não mostra mais imagem quebrada quando o papel de parede não pode ser lido"
  ],
- "publicado": "2026-12-06 19:35"
+ "publicado": "2026-12-07 02:25"
 }
