@@ -1,12 +1,12 @@
 {
  "app": "eccoa",
- "versao": "1.4.4",
- "arquivo": "eccoa-atualizacao-1.4.4.zip",
- "sha256": "7cfdd49c2e0ee0ede5e02d174e24165b5f4ac93ba40a8c7e98a16b3a0cf70ea3",
- "tamanho": 5503141,
+ "versao": "1.4.5",
+ "arquivo": "eccoa-atualizacao-1.4.5.zip",
+ "sha256": "8ed0abe0ff216f19e5341f97051e7cca2ae35e5f310b526273c1dca66f7b2ddc",
+ "tamanho": 5503888,
  "novidades": [
-  "Instalar em outro computador ficou mais fácil: baixe em eccoanhocune-hub.github.io/eccoa/baixar e dê dois cliques em Instalar Eccoa, sem extrair nada",
-  "O instalador no Google Drive mantém sempre o mesmo link"
+  "Avisos de que deu certo aparecem em verde (antes saíam em vermelho, como se fosse erro)",
+  "Correção: o backup feito antes de cada atualização não some mais a partir da versão 1.4.10"
  ],
- "publicado": "2026-12-16 13:18"
+ "publicado": "2026-12-16 19:04"
 }
