@@ -1,12 +1,12 @@
 {
  "app": "eccoa",
- "versao": "1.4.3",
- "arquivo": "eccoa-atualizacao-1.4.3.zip",
- "sha256": "9d00228f49f3d7a81d7f772289803397905adf43b26af9699ff3b925fe6e3895",
- "tamanho": 5500870,
+ "versao": "1.4.4",
+ "arquivo": "eccoa-atualizacao-1.4.4.zip",
+ "sha256": "7cfdd49c2e0ee0ede5e02d174e24165b5f4ac93ba40a8c7e98a16b3a0cf70ea3",
+ "tamanho": 5503141,
  "novidades": [
-  "Botões com acabamento mais caprichado e foco visível pelo teclado",
-  "Correção: a prévia da tela de descanso não mostra mais imagem quebrada quando o papel de parede não pode ser lido"
+  "Instalar em outro computador ficou mais fácil: baixe em eccoanhocune-hub.github.io/eccoa/baixar e dê dois cliques em Instalar Eccoa, sem extrair nada",
+  "O instalador no Google Drive mantém sempre o mesmo link"
  ],
- "publicado": "2026-12-07 02:25"
+ "publicado": "2026-12-16 13:18"
 }
