@@ -1,12 +1,12 @@
 {
  "app": "eccoa",
- "versao": "1.4.5",
- "arquivo": "eccoa-atualizacao-1.4.5.zip",
- "sha256": "8ed0abe0ff216f19e5341f97051e7cca2ae35e5f310b526273c1dca66f7b2ddc",
- "tamanho": 5503888,
+ "versao": "1.4.6",
+ "arquivo": "eccoa-atualizacao-1.4.6.zip",
+ "sha256": "d738fa24ab1c22dc74704ee6ceff5d6b002d74ea23094526da8182e0901acbca",
+ "tamanho": 5507401,
  "novidades": [
-  "Avisos de que deu certo aparecem em verde (antes saíam em vermelho, como se fosse erro)",
-  "Correção: o backup feito antes de cada atualização não some mais a partir da versão 1.4.10"
+  "Pequenas animações no painel: um eco no ponto do clique, o conteúdo entrando ao trocar de aba e o cartão do culto deslizando quando muda o item",
+  "Os avisos entram e saem suavemente. A tela da igreja continua sem nenhuma animação"
  ],
- "publicado": "2026-12-16 19:04"
+ "publicado": "2026-12-17 13:37"
 }
