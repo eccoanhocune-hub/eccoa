@@ -1,11 +1,13 @@
 {
  "app": "eccoa",
- "versao": "1.4.8",
- "arquivo": "eccoa-atualizacao-1.4.8.zip",
- "sha256": "10a53f53d9e756228313191a38e12128702a8f73ea134309ae7d443da97c752c",
- "tamanho": 5513465,
+ "versao": "1.4.9",
+ "arquivo": "eccoa-atualizacao-1.4.9.zip",
+ "sha256": "24ef42788b933e8cfe958cef407b4dcc79fdefa6063c3a57c35353bcecc80731",
+ "tamanho": 5680033,
  "novidades": [
-  "Controles do culto mais bonitos: ícones em Anterior, Tocar/Pausar e Próximo, botão de pausa destacado enquanto toca, avanço automático como chave e atalhos do teclado em teclas"
+  "Checagem antes do culto no topo da aba Culto: confere tela, TV, celular, nuvem, mídias e espaço, e testa o som com dois bipes",
+  "Ao pausar música, fundo musical ou hino, o som baixa suave",
+  "Aviso enquanto a senha do administrador for a padrão; senha nova com 6 ou mais caracteres"
  ],
- "publicado": "2026-12-18 13:26"
+ "publicado": "2026-12-18 20:02"
 }
