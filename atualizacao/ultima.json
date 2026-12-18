@@ -2,12 +2,12 @@
  "app": "eccoa",
  "versao": "1.4.9",
  "arquivo": "eccoa-atualizacao-1.4.9.zip",
- "sha256": "24ef42788b933e8cfe958cef407b4dcc79fdefa6063c3a57c35353bcecc80731",
- "tamanho": 5680033,
+ "sha256": "fb48f3985e06857e53e0ef5f54c4aa4b9c03c51835b4e57fc099c26853b13698",
+ "tamanho": 5679716,
  "novidades": [
   "Checagem antes do culto no topo da aba Culto: confere tela, TV, celular, nuvem, mídias e espaço, e testa o som com dois bipes",
   "Ao pausar música, fundo musical ou hino, o som baixa suave",
   "Aviso enquanto a senha do administrador for a padrão; senha nova com 6 ou mais caracteres"
  ],
- "publicado": "2026-12-18 20:02"
+ "publicado": "2026-12-18 20:03"
 }
