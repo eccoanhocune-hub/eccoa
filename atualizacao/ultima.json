@@ -1,12 +1,11 @@
 {
  "app": "eccoa",
- "versao": "1.4.7",
- "arquivo": "eccoa-atualizacao-1.4.7.zip",
- "sha256": "5bcde6327ff67202c8bbec8a2be1cee0e74b42d2da225cc95a81d2db98db64e3",
- "tamanho": 5511503,
+ "versao": "1.4.8",
+ "arquivo": "eccoa-atualizacao-1.4.8.zip",
+ "sha256": "10a53f53d9e756228313191a38e12128702a8f73ea134309ae7d443da97c752c",
+ "tamanho": 5513465,
  "novidades": [
-  "Ajustes divididos em categorias, com um índice fixo no topo que leva direto a cada uma",
-  "No PC da igreja, o Eccoa abre sozinho quando o computador liga (dá para desligar em Ajustes, Este computador)"
+  "Controles do culto mais bonitos: ícones em Anterior, Tocar/Pausar e Próximo, botão de pausa destacado enquanto toca, avanço automático como chave e atalhos do teclado em teclas"
  ],
- "publicado": "2026-12-18 13:11"
+ "publicado": "2026-12-18 13:26"
 }
