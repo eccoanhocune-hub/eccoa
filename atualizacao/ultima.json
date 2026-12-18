@@ -1,12 +1,12 @@
 {
  "app": "eccoa",
- "versao": "1.4.6",
- "arquivo": "eccoa-atualizacao-1.4.6.zip",
- "sha256": "d738fa24ab1c22dc74704ee6ceff5d6b002d74ea23094526da8182e0901acbca",
- "tamanho": 5507401,
+ "versao": "1.4.7",
+ "arquivo": "eccoa-atualizacao-1.4.7.zip",
+ "sha256": "5bcde6327ff67202c8bbec8a2be1cee0e74b42d2da225cc95a81d2db98db64e3",
+ "tamanho": 5511503,
  "novidades": [
-  "Pequenas animações no painel: um eco no ponto do clique, o conteúdo entrando ao trocar de aba e o cartão do culto deslizando quando muda o item",
-  "Os avisos entram e saem suavemente. A tela da igreja continua sem nenhuma animação"
+  "Ajustes divididos em categorias, com um índice fixo no topo que leva direto a cada uma",
+  "No PC da igreja, o Eccoa abre sozinho quando o computador liga (dá para desligar em Ajustes, Este computador)"
  ],
- "publicado": "2026-12-17 13:37"
+ "publicado": "2026-12-18 13:11"
 }
