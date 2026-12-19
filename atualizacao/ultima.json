@@ -1,11 +1,11 @@
 {
  "app": "eccoa",
- "versao": "1.5.3",
- "arquivo": "eccoa-atualizacao-1.5.3.zip",
- "sha256": "0a0d459f737c0ed5db081f5dc1d17058096a45dde00fbda74ac2ea9855786fbe",
- "tamanho": 5692104,
+ "versao": "1.6.0",
+ "arquivo": "eccoa-atualizacao-1.6.0.zip",
+ "sha256": "aac1ab469eb83a4a2a7371db1ca118e88bcefa1138d3b057f332eed2fd248d47",
+ "tamanho": 5709889,
  "novidades": [
-  "A instalação não cria mais o atalho \"Eccoa - Tela da igreja\" (a tela da igreja abre sozinha na TV) e apaga o antigo"
+  "Vídeo do YouTube: cole o link na hora de escolher a mídia e toque em Converter vídeo (até 1080p)"
  ],
- "publicado": "2026-12-19 10:27"
+ "publicado": "2026-12-19 11:18"
 }
