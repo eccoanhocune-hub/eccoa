@@ -1,11 +1,11 @@
 {
  "app": "eccoa",
- "versao": "1.5.2",
- "arquivo": "eccoa-atualizacao-1.5.2.zip",
- "sha256": "440718070ee5c86d6b79193ee1467b25c70a6b9794262ce366b8101d84d4528b",
- "tamanho": 5692070,
+ "versao": "1.5.3",
+ "arquivo": "eccoa-atualizacao-1.5.3.zip",
+ "sha256": "0a0d459f737c0ed5db081f5dc1d17058096a45dde00fbda74ac2ea9855786fbe",
+ "tamanho": 5692104,
  "novidades": [
-  "Correção: no computador em que a janela própria do Eccoa não abre, ele agora continua pelo Edge em vez de fechar"
+  "A instalação não cria mais o atalho \"Eccoa - Tela da igreja\" (a tela da igreja abre sozinha na TV) e apaga o antigo"
  ],
- "publicado": "2026-12-19 09:14"
+ "publicado": "2026-12-19 10:27"
 }
