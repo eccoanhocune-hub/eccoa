@@ -1,11 +1,11 @@
 {
  "app": "eccoa",
- "versao": "1.5.0",
- "arquivo": "eccoa-atualizacao-1.5.0.zip",
- "sha256": "05ad8b6173245d7bc0f9c16887ca19f8893b154787e4bf3f7f6e2ebb0e8fdf2b",
- "tamanho": 5689569,
+ "versao": "1.5.1",
+ "arquivo": "eccoa-atualizacao-1.5.1.zip",
+ "sha256": "cb439799357cef0b3f3e9d08c10e80ea4757bfbc5d8099105ba1a85ad13be1fe",
+ "tamanho": 5689580,
  "novidades": [
-  "Organização interna do programa (o funcionamento continua o mesmo)"
+  "Limpeza de arquivos antigos que o programa não usa mais"
  ],
- "publicado": "2026-12-18 20:57"
+ "publicado": "2026-12-18 21:13"
 }
