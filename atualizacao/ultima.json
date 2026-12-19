@@ -1,11 +1,11 @@
 {
  "app": "eccoa",
- "versao": "1.5.1",
- "arquivo": "eccoa-atualizacao-1.5.1.zip",
- "sha256": "cb439799357cef0b3f3e9d08c10e80ea4757bfbc5d8099105ba1a85ad13be1fe",
- "tamanho": 5689580,
+ "versao": "1.5.2",
+ "arquivo": "eccoa-atualizacao-1.5.2.zip",
+ "sha256": "440718070ee5c86d6b79193ee1467b25c70a6b9794262ce366b8101d84d4528b",
+ "tamanho": 5692070,
  "novidades": [
-  "Limpeza de arquivos antigos que o programa não usa mais"
+  "Correção: no computador em que a janela própria do Eccoa não abre, ele agora continua pelo Edge em vez de fechar"
  ],
- "publicado": "2026-12-18 21:13"
+ "publicado": "2026-12-19 09:14"
 }
